@@ -45,6 +45,7 @@ $result = [ordered]@{
         ffprobe = Find-CommandInfo 'ffprobe'
         python = Find-CommandInfo 'python'
         yt_dlp = Find-CommandInfo 'yt-dlp'
+        whisper = Find-CommandInfo 'whisper'
         arkcli = Find-CommandInfo 'arkcli'
         dreamina = Find-CommandInfo 'dreamina'
         git = Find-CommandInfo 'git'

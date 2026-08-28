@@ -30,6 +30,8 @@ For detailed shot evidence and labeling, read [references/analysis-method.md](re
 
 Apply `video-understand` for deterministic frame extraction and optional local transcription. Apply `minimax-h3-profile-distiller` when installed to produce scene evidence and a reusable H3 production profile. If the tools disagree, preserve both results and flag the discrepancy.
 
+On Windows, force Python and JSON subprocesses to UTF-8 so Chinese paths and transcripts are not decoded through the legacy console code page.
+
 Separate every conclusion into:
 
 - **Measured:** container metadata, timestamps, frame count, scene score, audio levels, file hashes.
