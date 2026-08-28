@@ -1,0 +1,14 @@
+outputs/
+.env
+*.key
+*.cookie
+cookies*.txt
+__pycache__/
+*.pyc
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.safetensors
+*.ckpt
+*.gguf

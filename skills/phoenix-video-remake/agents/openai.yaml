@@ -1,0 +1,5 @@
+interface:
+  display_name: "凤凰视频复刻"
+  short_description: "本地参考视频取证、镜头语法提炼、多模型复刻生成与质量检查"
+  brand_color: "#D94841"
+  default_prompt: "Use $phoenix-video-remake to analyze a local reference video, neutralize source-specific content, and create a generation-ready remake package."
