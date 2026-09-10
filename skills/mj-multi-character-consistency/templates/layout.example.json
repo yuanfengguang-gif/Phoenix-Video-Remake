@@ -1,0 +1,20 @@
+{
+  "template_only": true,
+  "schema_version": 2,
+  "request": {"path":"/abs/request.json","sha256":"REPLACE_WITH_64_HEX_SHA256"},
+  "canvas_size": [1456, 816],
+  "characters": [
+    {
+      "id": "REPLACE_WITH_ACTUAL_CHARACTER_ID",
+      "view_id": "REPLACE_WITH_MATCHING_APPROVED_VIEW",
+      "approval_evidence": "REPLACE_WITH_LOCAL_APPROVAL_RECORD_AND_SCOPE",
+      "source": {"path":"/abs/original-master.png","sha256":"REPLACE_WITH_64_HEX_SHA256"},
+      "crop": [0, 0, 390, 390],
+      "matte": {"path":"/abs/reviewed-390x390-L-mask.png","sha256":"REPLACE_WITH_64_HEX_SHA256"},
+      "output_size": [312, 312],
+      "position": [40, 65],
+      "protected_boxes_crop": [],
+      "note": "Replace all geometry and add every requested character. Empty protection boxes intentionally fail validation."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "template_only": true,
+  "schema_version": 2,
+  "consistency_mode": "fixed_view_pixel_locked",
+  "expected_ids": [],
+  "characters": [],
+  "scene_description": "REPLACE_WITH_ACTUAL_SCENE",
+  "style_reference": null,
+  "immutable_requirements": ["approved identity", "exact person count", "per-person position mapping"],
+  "additional_requirements": [],
+  "required_scene_checks": [],
+  "allowed_changes": [],
+  "new_head_angle_policy": "Use a matching approved view; otherwise report the gap, do not silently generate a substitute identity",
+  "authorization": {"provider":"Midjourney", "source":"RECORD_ACTUAL_USER_SCOPE", "existing_credit_only":true, "job_limit":0},
+  "output_policy": "Raw MJ and deterministic composite separate; no delivery with FAIL or UNKNOWN; no unconditional model guarantee"
+}

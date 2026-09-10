@@ -1,0 +1,7 @@
+{
+  "base": {"path": "inputs/reviewed-scene.png", "sha256": "REPLACE_WITH_SHA256"},
+  "candidate": {"path": "candidate-0.jpeg", "sha256": "REPLACE_WITH_SHA256"},
+  "alpha": {"path": "inputs/reviewed-alpha.png", "sha256": "REPLACE_WITH_SHA256"},
+  "authorities": [{"path": "authorities/cast.json", "sha256": "REPLACE_WITH_SHA256"}],
+  "faces": [{"id": "PERSON_ID", "box": [0, 0, 1, 1]}]
+}

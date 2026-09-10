@@ -1,0 +1,7 @@
+{
+  "prompt_path": "prompt.txt",
+  "images": [{"path": "inputs/mj-scene.png", "sha256": "REPLACE_WITH_SHA256"}],
+  "authorities": [{"path": "authorities/cast.json", "sha256": "REPLACE_WITH_SHA256"}],
+  "response_format": {"type": "image", "aspect_ratio": "16:9", "image_size": "2K"},
+  "authorization": {"max_new_posts": 1, "max_gets": 2, "automatic_retries": 0, "deadline_at": "2000-01-01T00:00:00Z", "user_instruction": "REPLACE_WITH_ACTUAL_CURRENT_AUTHORIZATION"}
+}

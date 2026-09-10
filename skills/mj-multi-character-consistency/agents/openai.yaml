@@ -1,0 +1,4 @@
+interface:
+  display_name: "MJ 多人物一致性"
+  short_description: "以保留 MJ 原有画风为硬条件，按镜头修脸并逐人验收身份与局部融合"
+  default_prompt: "使用 $mj-multi-character-consistency，按本镜需要逐人选择原脸保留或 Nano 参考编辑，以保留 MJ 原有画风为硬条件，仅合入合格局部，身份与风格同时通过后冻结本镜人脸；不以道具差异阻塞身份验证，并区分已验证路线与待验证混合机制。"
